@@ -42,7 +42,7 @@ export default function Navbar() {
         {/* 햄버거 버튼 (모바일) */}
         <button
           onClick={() => setOpen(true)}
-          className="md:hidden flex flex-col gap-1"
+          className="md:hidden flex flex-col gap-1 cursor-pointer"
         >
           <span className="w-6 h-[2px] bg-white"></span>
           <span className="w-6 h-[2px] bg-white"></span>

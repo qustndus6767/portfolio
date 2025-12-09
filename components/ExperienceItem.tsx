@@ -9,8 +9,11 @@ type Props = {
   website: string;
   description: string;
   skills: string[];
+  logo?: string;        // ✅ 추가
+  location?: string;   // ✅ 추가
   children: React.ReactNode;
 };
+
 
 export default function ExperienceItem({
   role,
